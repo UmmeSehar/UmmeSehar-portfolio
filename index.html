@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ummesehar | Full-Stack Web Developer</title>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Top Navigation -->
+  <header class="navbar">
+    <div class="container nav-container">
+      <a href="#home" class="logo">Ummesehar<span>.dev</span></a>
+      <nav class="nav-links" id="navLinks">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#experience">Experience</a>
+        <a href="#research">Research</a>
+        <a href="#contact" class="btn-nav">Contact</a>
+      </nav>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">
+        <i class="fas fa-bars"></i>
+      </button>
+    </div>
+  </header>
+
+  <!-- Hero Section with Default Faceless Person Avatar -->
+  <section id="home" class="hero">
+    <div class="container hero-grid">
+      <div class="hero-content">
+        <span class="badge"><i class="fas fa-check-circle"></i> Full-Stack Web Developer</span>
+        <h1>Hi, I'm <span>Ummesehar</span></h1>
+        <p class="subtitle">Web Developer | Full-Stack | PHP & MySQL | BSIT (CGPA 3.8)</p>
+        <p class="desc">
+          Web Developer and BSIT student with 3 years of freelance and remote experience building responsive, database-driven websites and web applications using HTML, CSS, JavaScript, Bootstrap, PHP, and MySQL.
+        </p>
+        <div class="hero-buttons">
+          <a href="#projects" class="btn btn-primary">See Projects <i class="fas fa-arrow-right"></i></a>
+          <a href="#contact" class="btn btn-outline">Get in Touch</a>
+        </div>
+      </div>
+
+      <!-- Faceless Default Avatar Card -->
+      <div class="profile-box">
+        <div class="faceless-avatar" aria-label="Default profile silhouette">
+          <svg viewBox="0 0 120 120" class="avatar-svg" role="img" aria-hidden="true">
+            <circle cx="60" cy="60" r="60" fill="#18243b" />
+            <circle cx="60" cy="44" r="20" fill="#64748b" />
+            <path d="M22 106 C24 80, 40 69, 60 69 C80 69, 96 80, 98 106" fill="#64748b" />
+          </svg>
+        </div>
+        <h3>Ummesehar</h3>
+        <p>Lahore, Pakistan</p>
+        <div class="mini-info">
+          <span>3+ Yrs Exp</span>
+          <span>•</span>
+          <span>3.8 CGPA</span>
+          <span>•</span>
+          <span>PHP / MySQL</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About & Education -->
+  <section id="about" class="section bg-alt">
+    <div class="container">
+      <div class="section-header">
+        <h2>About & Education</h2>
+      </div>
+      <div class="two-col">
+        <div class="card">
+          <h3>About Me</h3>
+          <p>
+            I build clean, responsive, and user-friendly websites and database-driven systems. My work covers front-end interfaces, server-side PHP logic, MySQL schemas, and deploying live projects on Vercel. I also explore AI-Driven Zero Trust cybersecurity.
+          </p>
+          <p><strong>Languages:</strong> English, Urdu, Punjabi</p>
+        </div>
+
+        <div class="card">
+          <h3>Education</h3>
+          <div class="list-item">
+            <strong>BS in Information Technology (BSIT)</strong>
+            <span>Minhaj University Lahore | Semester 5 | CGPA 3.8</span>
+          </div>
+          <div class="list-item">
+            <strong>Intermediate (Pre-Engineering)</strong>
+            <span>Aspire College Chawinda | 2022–2024 | Grade B</span>
+          </div>
+          <div class="list-item">
+            <strong>Matric (Science)</strong>
+            <span>Decent Public School Sialkot | 2020–2022 | Grade A</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Technical Skills -->
+  <section id="skills" class="section">
+    <div class="container">
+      <div class="section-header">
+        <h2>Technical Skills</h2>
+      </div>
+      <div class="grid-3">
+        <div class="card">
+          <h3>Front-End</h3>
+          <div class="tags">
+            <span>HTML5</span><span>CSS3</span><span>JavaScript (ES6)</span>
+            <span>Bootstrap</span><span>Flexbox & Grid</span><span>Responsive Design</span><span>DOM</span>
+          </div>
+        </div>
+
+        <div class="card">
+          <h3>Back-End & Database</h3>
+          <div class="tags">
+            <span>PHP</span><span>MySQL</span><span>SQL Joins</span>
+            <span>CRUD</span><span>REST APIs</span><span>JSON & AJAX</span><span>phpMyAdmin</span>
+          </div>
+        </div>
+
+        <div class="card">
+          <h3>Tools, Security & Basics</h3>
+          <div class="tags">
+            <span>Git & GitHub</span><span>VS Code</span><span>XAMPP</span>
+            <span>Vercel</span><span>Python</span><span>OOP & DSA</span><span>Zero Trust</span><span>SEO</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Key Projects -->
+  <section id="projects" class="section bg-alt">
+    <div class="container">
+      <div class="section-header">
+        <h2>Key Projects</h2>
+        <div class="filter-bar">
+          <button class="filter-btn active" data-filter="all">All</button>
+          <button class="filter-btn" data-filter="live">Live Sites</button>
+          <button class="filter-btn" data-filter="app">Apps & Systems</button>
+        </div>
+      </div>
+
+      <div class="grid-3">
+        <article class="card project" data-category="live">
+          <span class="tag-pill live">Live on Vercel</span>
+          <h3>Arxolon Technologies — Agency Website</h3>
+          <p>Company website presenting website, marketing, design, and video services with a clean, responsive layout.</p>
+          <a href="https://arxolon-website.vercel.app" target="_blank" rel="noopener">arxolon-website.vercel.app <i class="fas fa-arrow-up-right-from-square"></i></a>
+        </article>
+
+        <article class="card project" data-category="live">
+          <span class="tag-pill live">Live on Vercel</span>
+          <h3>Drug Shop — Pharmacy Website</h3>
+          <p>Mobile-friendly pharmacy website presenting products and healthcare services in a clear, fast-loading interface.</p>
+          <a href="https://drug-shop-pharmacy.vercel.app" target="_blank" rel="noopener">drug-shop-pharmacy.vercel.app <i class="fas fa-arrow-up-right-from-square"></i></a>
+        </article>
+
+        <article class="card project" data-category="app">
+          <span class="tag-pill">PHP & MySQL</span>
+          <h3>Grocery Management Web App</h3>
+          <p>Full-stack web app with add, edit, delete, and search product features, inventory tracking, and MySQL validation.</p>
+        </article>
+
+        <article class="card project" data-category="app">
+          <span class="tag-pill">SQL System</span>
+          <h3>Library Management System</h3>
+          <p>Database-driven system for managing books, members, borrowing records, issuance, and returns.</p>
+        </article>
+
+        <article class="card project" data-category="app">
+          <span class="tag-pill">Python</span>
+          <h3>Reflex Typer Game</h3>
+          <p>Interactive typing game with real-time score tracking, timer, event-driven logic, and input validation.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Experience & Research -->
+  <section id="experience" class="section">
+    <div class="container">
+      <div class="section-header">
+        <h2>Experience & Research</h2>
+      </div>
+      <div class="two-col">
+        <div class="card">
+          <h3>Experience</h3>
+          <div class="list-item">
+            <strong>Freelance Web Developer (3 Years | Remote)</strong>
+            <span>Built responsive sites and PHP/MySQL apps, handled forms and inventory, tested across browsers, and met deadlines.</span>
+          </div>
+          <div class="list-item">
+            <strong>Remote Web Developer — Markesta</strong>
+            <span>Built and maintained web pages in a remote team using Git/GitHub and collaborating via Zoom, Google Meet, and Teams.</span>
+          </div>
+        </div>
+
+        <div class="card" id="research">
+          <h3>Research</h3>
+          <div class="list-item">
+            <strong>AI-Driven Zero Trust Security Models with Self-Healing Mechanisms</strong>
+            <span>Researched how AI-driven Zero Trust models improve threat detection, security architecture, and automated recovery for cyber resilience.</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="section bg-alt">
+    <div class="container">
+      <div class="section-header">
+        <h2>Contact Me</h2>
+      </div>
+      <div class="two-col">
+        <div class="card">
+          <h3>Direct Details</h3>
+          <p><strong>Location:</strong> Nadeem Park Kotlakhpat, Peco Road, Lahore</p>
+          <p><strong>Phone / WhatsApp:</strong> <a href="tel:+923241282633">03241282633</a></p>
+          <p><strong>Email:</strong> <a href="mailto:ummesehar47@gmail.com">ummesehar47@gmail.com</a></p>
+          <p><strong>GitHub:</strong> <a href="https://github.com/UmmeSehar" target="_blank" rel="noopener">github.com/UmmeSehar</a></p>
+        </div>
+
+        <form class="card" id="contactForm">
+          <h3>Send a Message</h3>
+          <input type="text" id="name" placeholder="Your Name" required />
+          <input type="email" id="email" placeholder="Your Email" required />
+          <textarea id="message" rows="4" placeholder="Your Message" required></textarea>
+          <button type="submit" class="btn btn-primary full-btn">Send Email</button>
+          <p id="statusMsg" class="status-msg"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer-box">
+      <span>© 2026 Ummesehar</span>
+      <span>Built with HTML, CSS & JavaScript</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
